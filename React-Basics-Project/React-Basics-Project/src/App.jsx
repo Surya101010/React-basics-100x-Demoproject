@@ -1,0 +1,38 @@
+import { useState } from 'react'
+
+
+function App() {
+  return (<div style={{background :"#dfe6e9", height :"100vh"}}>
+    <div style={{display:'flex',justifyContent:"center",paddingTop:20}}><PostComponent></PostComponent></div>
+    
+  </div>
+  )
+}
+
+const style ={
+  width:200,backgroundColor:"white",borderRadius:10,borderColor:"grey",borderWidth :  1 ,padding : 20
+}
+function PostComponent(){
+  return<div style={style}>
+    <div style={{display:"flex"}}> 
+      <img src={"data:image/png;base64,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"} style={{
+        width:30,
+        height: 30,
+        borderRadius :20
+      }} />
+      <div style={{fontSize :12 , marginLeft :10}}>
+            <b>100Xdevs</b>
+            <div>
+            12,522k posts
+          <div>
+            12m Comments
+          </div>
+        </div>
+      </div>
+    </div>
+  <div>
+    Want to know how they got $6000 bounty
+  </div>
+  </div>
+}
+export default App 
